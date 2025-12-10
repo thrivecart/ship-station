@@ -58,7 +58,7 @@ class Stores extends BaseEndpoint
      *
      * @return \GuzzleHttp\Psr7\Response
      */
-    public function refreshStore($storeId = '', $refreshDate = null)
+    public function refreshStore(string $storeId = '', ?string $refreshDate = null)
     {
         $params = array();
         if($storeId != ''){
